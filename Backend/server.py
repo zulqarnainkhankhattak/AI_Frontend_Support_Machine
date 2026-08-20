@@ -1,13 +1,14 @@
 import json
+import os
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
-from api_key import OPENROUTER_API_KEY
 
+OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY")
 
-HOST = "localhost"
-PORT = 8000
+HOST = "0.0.0.0"
+PORT = int(os.environ.get("PORT", 8000))
 
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 MODEL = "openrouter/free"
