@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>AI Frontend Support Machine</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+    <div id="app">
+
+
+        <!-- =========================
+             Sidebar
+        ========================== -->
+
+        <aside class="sidebar">
+
+
+            <!-- Logo -->
+
+            <div class="logo">
+
+                <div class="logo-icon">
+                    &lt;/&gt;
+                </div>
+
+                <div>
+
+                    <h2>
+                        Frontend Support
+                    </h2>
+
+                    <span>
+                        AI Coding Assistant
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- New Chat -->
+
+            <button
+                id="newChatBtn"
+                class="new-chat-btn"
+            >
+                + New Chat
+            </button>
+
+
+            <!-- Recent Chats -->
+
+            <div class="sidebar-section">
+
+                <p class="section-title">
+                    Recent Chats
+                </p>
+
+                <div id="chatHistory"></div>
+
+            </div>
+
+
+            <!-- Frameworks -->
+
+            <div class="sidebar-section frameworks-section">
+
+                <p class="section-title">
+                    Frameworks & Technologies
+                </p>
+
+
+                <div class="framework-list">
+
+                    <button class="framework-item">
+                        <span>HTML</span>
+                    </button>
+
+                    <button class="framework-item">
+                        <span>CSS</span>
+                    </button>
+
+                    <button class="framework-item">
+                        <span>JavaScript</span>
+                    </button>
+
+                    <button class="framework-item">
+                        <span>Tailwind CSS</span>
+                    </button>
+
+                    <button class="framework-item">
+                        <span>React</span>
+                    </button>
+
+                    <button class="framework-item">
+                        <span>Node.js</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Sidebar Bottom -->
+
+            <div class="sidebar-bottom">
+
+                <p>
+                    AI Frontend Support Machine
+                </p>
+
+                <span>
+                    Built for Frontend Developers
+                </span>
+
+            </div>
+
+
+        </aside>
+
+
+
+        <!-- =========================
+             Main Chat Area
+        ========================== -->
+
+        <main class="chat-container">
+
+
+            <!-- Header -->
+
+            <header class="chat-header">
+
+                <div>
+
+                    <h1>
+                        AI Frontend Support Machine
+                    </h1>
+
+                    <p>
+                        Your intelligent assistant for HTML,
+                        CSS, JavaScript & Tailwind CSS
+                    </p>
+
+                </div>
+
+
+                <div class="header-actions">
+
+                    <!-- Theme Button -->
+
+                    <button
+                        id="themeToggle"
+                        class="theme-toggle"
+                        title="Toggle Theme"
+                    >
+                        🌙
+                    </button>
+
+
+                    <!-- AI Status -->
+
+                    <div class="status">
+
+                        <span class="status-dot"></span>
+
+                        AI Online
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- =========================
+                 Messages
+            ========================== -->
+
+            <section
+                id="chatMessages"
+                class="chat-messages"
+            >
+
+
+                <!-- Welcome Screen -->
+
+                <div class="welcome-screen">
+
+
+                    <div class="welcome-icon">
+                        &lt;/&gt;
+                    </div>
+
+
+                    <h2>
+                        Build better frontend code.
+                    </h2>
+
+
+                    <p>
+                        Ask me to create, explain, debug
+                        or improve your HTML, CSS,
+                        JavaScript and Tailwind CSS code.
+                    </p>
+
+
+                    <!-- Suggestions -->
+
+                    <div class="suggestions">
+
+
+                        <button class="suggestion">
+                            Create a responsive navbar
+                        </button>
+
+
+                        <button class="suggestion">
+                            Build a modern login page
+                        </button>
+
+
+                        <button class="suggestion">
+                            Fix my JavaScript code
+                        </button>
+
+
+                        <button class="suggestion">
+                            Create a Tailwind dashboard
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =========================
+                 Input Area
+            ========================== -->
+
+            <footer class="input-area">
+
+
+                <div class="input-wrapper">
+
+
+                    <textarea
+                        id="messageInput"
+                        placeholder="Ask anything about frontend development..."
+                        rows="1"
+                    ></textarea>
+
+
+                    <button
+                        id="sendBtn"
+                        class="send-btn"
+                    >
+
+                        <span>
+                            Send
+                        </span>
+
+                        <span>
+                            ➤
+                        </span>
+
+                    </button>
+
+
+                </div>
+
+
+                <p class="input-note">
+
+                    AI Frontend Support Machine can
+                    generate and explain frontend code.
+
+                </p>
+
+
+            </footer>
+
+
+        </main>
+
+
+    </div>
+
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
