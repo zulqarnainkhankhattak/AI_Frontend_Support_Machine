@@ -5,7 +5,16 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
 
-OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY")
+try:
+    from api_key import OPENROUTER_API_KEY
+except ImportError:
+    OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY")
+
+if not OPENROUTER_API_KEY:
+    raise RuntimeError(
+        "OpenRouter API key not found. "
+        "Please add OPENROUTER_API_KEY to api_key.py."
+    )
 
 HOST = "0.0.0.0"
 PORT = int(os.environ.get("PORT", 8000))
